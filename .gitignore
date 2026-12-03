@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+coverage/
+android/
+ios/
+*.sqlite*
+*.db
+.env*
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+npm-debug.*
+.DS_Store

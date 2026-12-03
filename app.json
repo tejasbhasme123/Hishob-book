@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Hishob Book",
+    "slug": "expense-tracker",
+    "version": "1.0.0",
+    "icon": "./assets/app-icon.png",
+    "android": {
+      "package": "com.personal.pocketledger",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#144938"
+      },
+      "blockedPermissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.personal.pocketledger",
+      "supportsTablet": true
+    },
+    "orientation": "portrait",
+    "scheme": "pocketledger",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-status-bar",
+      "expo-sharing"
+    ],
+    "updates": {
+      "enabled": false
+    }
+  }
+}
